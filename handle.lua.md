@@ -47,7 +47,7 @@ LibHandle.keyWithFlags(kVK_ANSI_LeftBracket, xor(kCGEventFlagMaskShift,kCGEventF
 其中的`xor`是一个在`utils.lua`中实现的函数，用于异或运算。
 
 ### LibHandle.systemAction
-`LibHandle.systemAction`用于发送一个系统动作，现在支持的有`log out（注销）,sleep（睡眠）,shutdown（关机）,restart（重启）`
+`LibHandle.systemAction`用于发送一个系统动作，现在支持的有`log out（注销）,sleep（睡眠）,shut down（关机）,restart（重启）`
 
 **例** 注销
 
