@@ -1,10 +1,6 @@
 # MacGesture
 
-Mac 下的鼠标手势软件，项目地址：[https://github.com/CodeFalling/MacGesture](https://github.com/mtjo/MacStroke/)
-
-最新版本下载地址:https://github.com/MacGesture/MacGesture/releases/latest
-
-支持任意手势版本:https://github.com/mtjo/MacStroke/
+Mac 下的鼠标手势软件，项目地址：https://github.com/CodeFalling/MacGesture
 
 ## 配置选项（欢迎完善）
 
@@ -56,7 +52,7 @@ FIXME 增加对这个功能的说明
 
 - 添加 AppleScript 支持，以及通过gist/github分享等
 
-- 希望能参考Easystroke 完全自定义手势 (已解决https://github.com/mtjo/MacStroke/)
+- 希望能参考Easystroke 完全自定义手势
 
 - Go bigger点击之后,窗口会变大,再点击变回来,这时候文字应该变成Go smaller更合适点
 
