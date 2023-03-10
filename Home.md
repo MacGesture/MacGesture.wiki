@@ -1,6 +1,6 @@
 # MacGesture
 
-Mac 下的鼠标手势软件，项目地址：https://github.com/CodeFalling/MacGesture
+Mac 下的鼠标手势软件，项目地址：https://github.com/MacGesture/MacGesture
 
 ## 配置选项（欢迎完善）
 
@@ -28,7 +28,7 @@ FIXME 增加对这个功能的说明
 
 
 ## 问答
-**若是Bug反馈请至[[https://github.com/CodeFalling/MacGesture/issues]]提交issue**
+**若是Bug反馈请至[[https://github.com/MacGesture/MacGesture/issues]]提交issue**
 
 任何问题可以编辑这里。
 
